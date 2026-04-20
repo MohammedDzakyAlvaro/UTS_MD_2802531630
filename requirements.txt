@@ -1,0 +1,15 @@
+# Core
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+
+# Models
+xgboost
+lightgbm
+
+# API (future use)
+fastapi
+uvicorn
+pydantic
